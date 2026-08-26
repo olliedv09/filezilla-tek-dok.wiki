@@ -11,7 +11,7 @@ _Deretter så skal du velge Download FileZilla Client, som brukes for å koble t
 
 ![FileZilla download site](https://kinsta.com/wp-content/uploads/2021/12/download-filezilla.png)
 
-_Velg hvilke OPERATING SYSTEM du har (Windows, MAC eller Linux):_
+**_Velg hvilke OPERATING SYSTEM du har (Windows, MAC eller Linux):_**
 ![OPERATING SYSTEM](https://www.hostinger.com/tutorials/wp-content/uploads/sites/2/2024/03/filezilla-download-page.png)
 
 
