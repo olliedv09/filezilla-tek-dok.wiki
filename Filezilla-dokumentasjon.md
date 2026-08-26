@@ -31,7 +31,7 @@ _Når **FileZilla** har blitt nedlastet, så må du gjøre disse stegene:_
 
 #### Bruk (tilkobling og filoverføring)
 
-Når programmet er åpnet, er skjermen delt inn i to store vinduer. **Venstre side** viser din egen PC, og **høyre side** viser serveren (internett). Målet er å flytte filer mellom disse to sidene på en _sikker_ måte.
+Når programmet er åpnet, vil skjermen bli delt inn i to vinduer. **Venstre side** viser din egen PC, og **høyre side** viser serveren. Målet er å flytte filer mellom disse to sidene på en **sikker** måte.
 
 #### Slik kobler du til serveren
 
@@ -48,20 +48,20 @@ Klikk på den store knappen hvor det står **Hurtig tilkobling** for å koble ti
 
 Når du har koblet til, vil du se alle mappene på serveren dukke opp på høyre side.
 
-1. Finn filen du vil sende på **venstre side** (din PC).
-2. **Klikk og dra** filen over til **høyre side** (serveren).
-3. Du kan også bare høyre klikke på filen og velge **Last opp**.
+1. Finn filen du vil sende på venstre side (din PC).
+2. Klikk og dra filen over til høyre side (serveren).
+3. Du kan også bare høyre klikke på filen og velge Last opp.
 
 #### Slik henter du filer (Laste ned)
 
 Hvis du vil hente en fil fra serveren og lagre den på din egen PC, gjør du bare det samme i omvendt rekkefølge:
 
 1. Finn filen på **høyre side** (serveren).
-2. **Klikk og dra** den over til **venstre side** (din PC).
+2. Klikk og dra den over til venstre side (din PC).
 
 Når du gjør dette, laster du ned filen til din egen maskin.
 
-**Om du fant denne tekniske dokumentasjonen hjelp full, så kan du sjekke ut profilen min!**
+### **Om du fant denne tekniske dokumentasjonen hjelp full, så kan du sjekke ut profilen min!**
 
 - [Linken til profilen min:](https://github.com/olliedv09)
 
