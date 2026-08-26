@@ -18,4 +18,15 @@ _Deretter så skal du velge Download FileZilla Client, som brukes for å koble t
 
 #### Installasjon
 
+_Når **FileZilla** har blitt nedlastet, så må du gjøre disse stegene:_
+
+-Åpne filen som du har fått i **Nedlastninger** mappen din i **Filutforsker**.
+-Godta brukerkontroll om Windows spør om å få gjøre endringer på enheten din.
+-Godta lisensavtale når du blir spurt om det.
+-Velg om programmet skal være tilgjengelig for alle bruker på PC-en din eller bare deg.
+-Deretter vil du se at standardvalg av komponenter er huket av, la det være sånn.
+-Velg lagringsstedet
+-Nå vil du kanskje bli tilbudt ekstra programvarer av FileZilla, som for eksempel antivirus eller nettlesere, kryss av nei eller klikk **Decline** om du bare vil ha FileZilla.
+-Då kan du trykke **installer** også **ferdig**. Programmet skal åpne seg automatisk.
+
 #### Bruk
