@@ -31,22 +31,22 @@ _Når **FileZilla** har blitt nedlastet, så må du gjøre disse stegene:_
 
 #### Bruk (tilkobling og filoverføring)
 
-Når programmet er åpnet, vil skjermen bli delt inn i to vinduer. **Venstre side** viser din egen PC, og **høyre side** viser serveren. Målet er å flytte filer mellom disse to sidene på en **sikker** måte.
+_Når programmet er åpnet, vil skjermen bli delt inn i to vinduer. **Venstre side** viser din egen PC, og **høyre side** viser serveren. Målet er å flytte filer mellom disse to sidene på en **sikker** måte._
 
 #### Slik kobler du til serveren
 
-Helt øverst i programmet ser du fire tomme felt.
+_Helt øverst i programmet ser du fire tomme felt._
 
 * **Vert (Host):** Serveradressen.
 * **Brukernavn:** Ditt brukernavn.
 * **Passord:** Ditt passord.
 * **Port:**
 
-Klikk på den store knappen hvor det står **Hurtig tilkobling** for å koble til.
+_Klikk på den store knappen hvor det står **Hurtig tilkobling** for å koble til._
 
 #### Slik sender du filer
 
-Når du har koblet til, vil du se alle mappene på serveren dukke opp på høyre side.
+_Når du har koblet til, vil du se alle mappene på serveren dukke opp på høyre side._
 
 1. Finn filen du vil sende på venstre side (din PC).
 2. Klikk og dra filen over til høyre side (serveren).
@@ -54,12 +54,12 @@ Når du har koblet til, vil du se alle mappene på serveren dukke opp på høyre
 
 #### Slik henter du filer (Laste ned)
 
-Hvis du vil hente en fil fra serveren og lagre den på din egen PC, gjør du bare det samme i omvendt rekkefølge:
+_Hvis du vil hente en fil fra serveren og lagre den på din egen PC, gjør du bare det samme i omvendt rekkefølge:_
 
 1. Finn filen på **høyre side** (serveren).
 2. Klikk og dra den over til venstre side (din PC).
 
-Når du gjør dette, laster du ned filen til din egen maskin.
+_Når du gjør dette, laster du ned filen til din egen maskin._
 
 ### **Om du fant denne tekniske dokumentasjonen hjelp full, så kan du sjekke ut profilen min!**
 
