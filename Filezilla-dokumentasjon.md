@@ -2,7 +2,7 @@
 
 ### Dette er en teknisk dokumentasjon som skal hjelpe deg med programvaren **FileZilla**.
 
-#### Sikker nedlasting
+#### **Sikker nedlasting**
 
 _Gå til filezilla sin offisielle nettside. Linken ligger under!:_
 - [Linken til FileZilla nettsiden:](https://filezilla-project.org/)
