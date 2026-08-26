@@ -26,7 +26,7 @@ _Når **FileZilla** har blitt nedlastet, så må du gjøre disse stegene:_
 - Velg om programmet skal være tilgjengelig for alle bruker på PC-en din eller bare deg.
 - Deretter vil du se at standardvalg av komponenter er huket av, la det være sånn.
 - Velg lagringsstedet
-- Nå vil du kanskje bli tilbudt ekstra programvarer av FileZilla, som for eksempel antivirus eller nettlesere, kryss av nei eller klikk **Decline** om du bare vil ha FileZilla.
+- Nå vil du kanskje bli tilbudt ekstra programvarer av **FileZilla**, som for eksempel antivirus eller nettlesere, kryss av nei eller klikk **Decline** om du bare vil ha **FileZilla**.
 - Då kan du trykke **installer** også **ferdig**. Programmet skal åpne seg automatisk.
 
 #### Bruk
