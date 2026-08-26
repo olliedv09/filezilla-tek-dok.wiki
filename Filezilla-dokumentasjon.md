@@ -29,4 +29,5 @@ _Når **FileZilla** har blitt nedlastet, så må du gjøre disse stegene:_
 - Nå vil du kanskje bli tilbudt ekstra programvarer av **FileZilla**, som for eksempel antivirus eller nettlesere, kryss av nei eller klikk **Decline** om du bare vil ha **FileZilla**.
 - Då kan du trykke **installer** også **ferdig**. Programmet skal åpne seg automatisk.
 
-#### Bruk
+#### Bruk (tilkobling og filoverføring)
+
