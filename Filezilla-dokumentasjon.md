@@ -1,6 +1,6 @@
 ## **Filezilla dokumentasjon - veiledning**
 
-_Dette er en teknisk dokumentasjon som skal hjelpe deg med programvaren **FileZilla**._
+### Dette er en teknisk dokumentasjon som skal hjelpe deg med programvaren **FileZilla**.
 
 #### Sikker nedlasting
 
