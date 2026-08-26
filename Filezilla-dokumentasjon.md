@@ -59,4 +59,9 @@ Hvis du vil hente en fil fra serveren og lagre den på din egen PC, gjør du bar
 1. Finn filen på **høyre side** (serveren).
 2. **Klikk og dra** den over til **venstre side** (din PC).
 
-Når du gjør dette, laster du <u>ned</u> filen til din egen maskin.
+Når du gjør dette, laster du ned filen til din egen maskin.
+
+**Om du fant denne tekniske dokumentasjonen hjelp full, så kan du sjekke ut profilen min!**
+
+- [Linken til profilen min:]()
+
