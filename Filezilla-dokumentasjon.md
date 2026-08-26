@@ -31,3 +31,19 @@ _Når **FileZilla** har blitt nedlastet, så må du gjøre disse stegene:_
 
 #### Bruk (tilkobling og filoverføring)
 
+Når programmet er åpnet, er skjermen delt inn i to store vinduer. **Venstre side** viser din egen PC, og **høyre side** viser serveren (internett). Målet er å flytte filer mellom disse to sidene på en _sikker_ måte.
+
+#### Slik kobler du til serveren
+
+Helt øverst i programmet ser du fire tomme felt.
+
+* **Vert (Host):** Serveradressen.
+* **Brukernavn:** Ditt brukernavn.
+* **Passord:** Ditt passord.
+* **Port:** Skriv **21** (for vanlig FTP) eller **22** (for sikker SFTP).
+
+Klikk på den store knappen hvor det står **Hurtigtilkobling** (Quickconnect) for å koble til.
+
+![Skjermbilde av hurtigtilkobling i FileZilla](lim_inn_lenke_til_bilde_av_quickconnect_her.png)
+
+## Slik sender du filer (Laste opp)
