@@ -63,5 +63,5 @@ Når du gjør dette, laster du ned filen til din egen maskin.
 
 **Om du fant denne tekniske dokumentasjonen hjelp full, så kan du sjekke ut profilen min!**
 
-- [Linken til profilen min:]()
+- [Linken til profilen min:](https://github.com/olliedv09)
 
