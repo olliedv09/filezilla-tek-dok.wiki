@@ -5,9 +5,9 @@
 #### Sikker nedlasting
 
 _Gå til filezilla sin offisielle nettside. Deretter så kan du trykke på linken under:_
-- [Linken til Filezilla nettsiden:](https://filezilla-project.org/)
+- [Linken til FileZilla nettsiden:](https://filezilla-project.org/)
 
-_Deretter så 
+_Deretter så skal du velge Download FileZilla Client, som brukes for å koble til servere._
 
 #### Installasjon
 
