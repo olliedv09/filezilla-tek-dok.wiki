@@ -42,7 +42,7 @@ Helt øverst i programmet ser du fire tomme felt.
 * **Passord:** Ditt passord.
 * **Port:**
 
-Klikk på den store knappen hvor det står **Hurtigtilkobling** for å koble til.
+Klikk på den store knappen hvor det står **Hurtig tilkobling** for å koble til.
 
 #### Slik sender du filer
 
