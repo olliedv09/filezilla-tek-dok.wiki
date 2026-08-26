@@ -40,10 +40,23 @@ Helt øverst i programmet ser du fire tomme felt.
 * **Vert (Host):** Serveradressen.
 * **Brukernavn:** Ditt brukernavn.
 * **Passord:** Ditt passord.
-* **Port:** Skriv **21** (for vanlig FTP) eller **22** (for sikker SFTP).
+* **Port:**
 
-Klikk på den store knappen hvor det står **Hurtigtilkobling** (Quickconnect) for å koble til.
+Klikk på den store knappen hvor det står **Hurtigtilkobling** for å koble til.
 
-![Skjermbilde av hurtigtilkobling i FileZilla](lim_inn_lenke_til_bilde_av_quickconnect_her.png)
+#### Slik sender du filer
 
-## Slik sender du filer (Laste opp)
+Når du har koblet til, vil du se alle mappene på serveren dukke opp på høyre side.
+
+1. Finn filen du vil sende på **venstre side** (din PC).
+2. **Klikk og dra** filen over til **høyre side** (serveren). Det fungerer akkurat som å flytte en fil mellom to mapper på PC-en din.
+3. Du kan også bare høyreklikke på filen og velge **Last opp**.
+
+## Slik henter du filer (Laste ned)
+
+Hvis du vil hente en fil fra serveren og lagre den på din egen PC, gjør du bare det samme i omvendt rekkefølge:
+
+1. Finn filen på **høyre side** (serveren).
+2. **Klikk og dra** den over til **venstre side** (din PC).
+
+Når du gjør dette, laster du <u>ned</u> filen til din egen maskin.
