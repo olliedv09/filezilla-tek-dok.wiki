@@ -9,7 +9,7 @@ _Gå til filezilla sin offisielle nettside. Deretter så kan du trykke på linke
 
 _Deretter så skal du velge Download FileZilla Client, som brukes for å koble til servere._
 
-![FileZilla download site]()
+![FileZilla download site](https://www.hostinger.com/tutorials/wp-content/uploads/sites/2/2024/03/filezilla-download-page.png)
 
 #### Installasjon
 
