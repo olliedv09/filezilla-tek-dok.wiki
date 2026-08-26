@@ -10,7 +10,7 @@ _Gå til filezilla sin offisielle nettside. Deretter så kan du trykke på linke
 _Deretter så skal du velge Download FileZilla Client, som brukes for å koble til servere eller Download **FileZilla** Server, som brukes for å gjøre PC-en din om til en server sånn at andre kan koble til den og hente eller laste opp filer._
 
 **_Velg hvilke versjon du skal velge!_**
-![FileZilla download site]()
+![FileZilla download site](68747470733a2f2f6b696e7374612e636f6d2f77702d636f6e74656e742f75706c6f6164732f323032312f31322f646f776e6c6f61642d66696c657a696c6c612e706e67)
 
 **_Velg hvilke OPERATING SYSTEM du har (Windows, MAC eller Linux):_**
 ![OPERATING SYSTEM]()
