@@ -49,10 +49,10 @@ Klikk på den store knappen hvor det står **Hurtigtilkobling** for å koble til
 Når du har koblet til, vil du se alle mappene på serveren dukke opp på høyre side.
 
 1. Finn filen du vil sende på **venstre side** (din PC).
-2. **Klikk og dra** filen over til **høyre side** (serveren). Det fungerer akkurat som å flytte en fil mellom to mapper på PC-en din.
-3. Du kan også bare høyreklikke på filen og velge **Last opp**.
+2. **Klikk og dra** filen over til **høyre side** (serveren).
+3. Du kan også bare høyre klikke på filen og velge **Last opp**.
 
-## Slik henter du filer (Laste ned)
+#### Slik henter du filer (Laste ned)
 
 Hvis du vil hente en fil fra serveren og lagre den på din egen PC, gjør du bare det samme i omvendt rekkefølge:
 
