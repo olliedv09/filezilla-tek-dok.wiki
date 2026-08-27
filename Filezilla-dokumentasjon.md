@@ -50,7 +50,6 @@ _Når du har koblet til, vil du se alle mappene på serveren dukke opp på høyr
 
 1. Finn filen du vil sende på venstre side (din PC).
 2. Klikk og dra filen over til høyre side (serveren).
-3. Du kan også bare høyre klikke på filen og velge Last opp.
 
 #### Slik henter du filer (Laste ned)
 
