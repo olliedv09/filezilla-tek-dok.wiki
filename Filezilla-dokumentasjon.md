@@ -51,15 +51,6 @@ _Når du har koblet til, vil du se alle mappene på serveren dukke opp på høyr
 1. Finn filen du vil sende på venstre side (din PC).
 2. Klikk og dra filen over til høyre side (serveren).
 
-#### Slik henter du filer (Laste ned)
-
-_Hvis du vil hente en fil fra serveren og lagre den på din egen PC, gjør du bare det samme i omvendt rekkefølge:_
-
-1. Finn filen på **høyre side** (serveren).
-2. Klikk og dra den over til venstre side (din PC).
-
-_Når du gjør dette, laster du ned filen til din egen maskin._
-
 ### **Om du fant denne tekniske dokumentasjonen hjelp full, så kan du sjekke ut profilen min!**
 
 - [Linken til profilen min:](https://github.com/olliedv09)
